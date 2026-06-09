@@ -1,0 +1,10 @@
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\obj\Debug\ThreadManagement.csproj.AssemblyReference.cache
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\obj\Debug\ThreadManagement.Form1.resources
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\obj\Debug\ThreadManagement.Properties.Resources.resources
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\obj\Debug\ThreadManagement.csproj.GenerateResource.cache
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\obj\Debug\ThreadManagement.csproj.CoreCompileInputs.cache
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\bin\Debug\ThreadManagement.exe.config
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\bin\Debug\ThreadManagement.exe
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\bin\Debug\ThreadManagement.pdb
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\obj\Debug\ThreadManagement.exe
+F:\Study\Operating System Principles\BaiTap\BTTH\ThreadManagement\ThreadManagement\obj\Debug\ThreadManagement.pdb

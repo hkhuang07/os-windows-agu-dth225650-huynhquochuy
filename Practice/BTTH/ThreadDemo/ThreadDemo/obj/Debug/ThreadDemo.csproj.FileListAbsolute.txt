@@ -1,0 +1,10 @@
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\bin\Debug\ThreadDemo.exe.config
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\bin\Debug\ThreadDemo.exe
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\bin\Debug\ThreadDemo.pdb
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\obj\Debug\ThreadDemo.csproj.AssemblyReference.cache
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\obj\Debug\ThreadDemo.Form1.resources
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\obj\Debug\ThreadDemo.Properties.Resources.resources
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\obj\Debug\ThreadDemo.csproj.GenerateResource.cache
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\obj\Debug\ThreadDemo.csproj.CoreCompileInputs.cache
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\obj\Debug\ThreadDemo.exe
+F:\Study\NL_HeDieuHanh\BaiTap\BTTH\ThreadDemo\ThreadDemo\obj\Debug\ThreadDemo.pdb
